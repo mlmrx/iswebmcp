@@ -1,44 +1,14 @@
 {
-  "generatedAt": "2026-11-29T21:49:40.600Z",
+  "generatedAt": "2026-12-01T04:30:43.411Z",
   "policy": "Unpublished discovery leads only. A repository match is not a deployment and is never promoted without first-party page or runtime evidence.",
-  "previousCandidateCount": 0,
-  "candidateCount": 150,
+  "previousCandidateCount": 150,
+  "candidateCount": 50,
   "candidates": [
     {
-      "repository": "abhi1693/devfeed.tech",
-      "path": "apps/web/README.md",
-      "url": "https://github.com/abhi1693/devfeed.tech/blob/8120460505cef0133a1096ae53155c517962ac86/apps/web/README.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "abhi1693/devfeed.tech",
-      "path": "apps/web/src/proxy.ts",
-      "url": "https://github.com/abhi1693/devfeed.tech/blob/8120460505cef0133a1096ae53155c517962ac86/apps/web/src/proxy.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "abhi1693/devfeed.tech",
-      "path": "scripts/testing/nonce-csp.mjs",
-      "url": "https://github.com/abhi1693/devfeed.tech/blob/8120460505cef0133a1096ae53155c517962ac86/scripts/testing/nonce-csp.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Abhigyan-Shekhar/Waggle-mcp",
+      "repository": "adrianabelarde/anim8-webmcp-playground",
       "path": "README.md",
-      "url": "https://github.com/Abhigyan-Shekhar/Waggle-mcp/blob/f554bba4435f5668ac2af1ff2001b9351f0e952d/README.md",
+      "url": "https://github.com/adrianabelarde/anim8-webmcp-playground/blob/57225952906ff39a980725a21ffc0f8fb6c7f6d6/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "agentpatterns-ai/website",
-      "path": "standards/webmcp.md",
-      "url": "https://github.com/agentpatterns-ai/website/blob/d55872253ab8d3a045a861d63a7d32c88cd7df40/standards/webmcp.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "ahastudio/til",
-      "path": "chrome/webmcp-early-preview.md",
-      "url": "https://github.com/ahastudio/til/blob/b8e156c9dc22f034e0287c4d455c5af5d10219fa/chrome/webmcp-early-preview.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "ahzs645/rendercv-app",
@@ -65,34 +35,10 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "alpininsight/insight-ui-webmcp",
-      "path": "CHANGELOG.md",
-      "url": "https://github.com/alpininsight/insight-ui-webmcp/blob/095282df970e5ab3baf152fa7f6451b31e7c857b/CHANGELOG.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "amirshnll/custom-device-emulation-chrome",
       "path": "site.js",
       "url": "https://github.com/amirshnll/custom-device-emulation-chrome/blob/ef1b7fc0690bbcb03a0737423cb30ffa7cd88100/site.js",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "api-evangelist/kin-score",
-      "path": "CHANGELOG.md",
-      "url": "https://github.com/api-evangelist/kin-score/blob/f0513467641b9c1c3f47716a297fb7794b1106a7/CHANGELOG.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "appsome/enty-mcp-server",
-      "path": "PLAN.md",
-      "url": "https://github.com/appsome/enty-mcp-server/blob/ed0b53c6e61a7fbbfa67185f0b455f74ba12c6dc/PLAN.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Auriti-Labs/geo-optimizer-skill",
-      "path": "src/geo_optimizer/core/audit_webmcp.py",
-      "url": "https://github.com/Auriti-Labs/geo-optimizer-skill/blob/70263d7322be9ed3eee4a5ff604072d5254fbed5/src/geo_optimizer/core/audit_webmcp.py",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "Automattic/kandelo",
@@ -107,106 +53,10 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "basgr/cf-webmcp",
-      "path": "docs/deployment.md",
-      "url": "https://github.com/basgr/cf-webmcp/blob/967c468de97dc1e6464898fae777a69d64da4c7f/docs/deployment.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "basgr/cf-webmcp",
-      "path": "scripts/build-config.ts",
-      "url": "https://github.com/basgr/cf-webmcp/blob/967c468de97dc1e6464898fae777a69d64da4c7f/scripts/build-config.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/doors/forest.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/doors/forest.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/doors/magic.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/doors/magic.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/doors/ocean.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/doors/ocean.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/duplicate-tool-names.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/duplicate-tool-names.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/enum-issue.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/enum-issue.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/pizza.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/pizza.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/same-origin-transition/page1.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/same-origin-transition/page1.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "beaufortfrancois/sandbox",
-      "path": "webmcp/same-origin-transition/page2.html",
-      "url": "https://github.com/beaufortfrancois/sandbox/blob/21d10661671a059148ecaafb83664af5332616fe/webmcp/same-origin-transition/page2.html",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "benbalter/word-to-markdown-js",
-      "path": "astro.config.mjs",
-      "url": "https://github.com/benbalter/word-to-markdown-js/blob/4c16d790259f3ae5a9750bbec34fa1d851fc362b/astro.config.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "benbalter/word-to-markdown-js",
-      "path": "docs/cloudflare-migration.md",
-      "url": "https://github.com/benbalter/word-to-markdown-js/blob/4c16d790259f3ae5a9750bbec34fa1d851fc362b/docs/cloudflare-migration.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "camille-hdl/cuisine-ead",
       "path": "README.md",
       "url": "https://github.com/camille-hdl/cuisine-ead/blob/edf82e1e65499773d9dc4813b9457fd8c6018846/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "cfjedimaster/webdemos",
-      "path": "webmcp/script.js",
-      "url": "https://github.com/cfjedimaster/webdemos/blob/3f3292a664fd3b0d3541df960ad4644aa26ecb6a/webmcp/script.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "Cloudflare-Mining/Cloudflare-Datamining",
-      "path": "data/blog/webmcp-commerce.html",
-      "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/b7cccf335bf1de4437c29f360ea669e9e17155c5/data/blog/webmcp-commerce.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Cloudflare-Mining/Cloudflare-Datamining",
-      "path": "data/blog/webmcp.html",
-      "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/b7cccf335bf1de4437c29f360ea669e9e17155c5/data/blog/webmcp.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "cloudflare/agents",
-      "path": "examples/webmcp/src/client.tsx",
-      "url": "https://github.com/cloudflare/agents/blob/30d843b10a3697eb8b07821d5ea7e0aedb574f4c/examples/webmcp/src/client.tsx",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "cocodedk/agent-benchmark",
@@ -221,12 +71,6 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "csound/web-ide",
-      "path": "docs/webmcp-research.md",
-      "url": "https://github.com/csound/web-ide/blob/d2a907955b9490d2d4f7c6c0974e6504e387d32f/docs/webmcp-research.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
       "repository": "cyphercodes/location-picker",
       "path": "docs/api.md",
       "url": "https://github.com/cyphercodes/location-picker/blob/077cfcb498da804f972465ac485020b40c3aa092/docs/api.md",
@@ -239,21 +83,15 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "discoveredlabs/awesome-aeo-seo",
-      "path": "README.md",
-      "url": "https://github.com/discoveredlabs/awesome-aeo-seo/blob/88577ceb4b8518c5fb3d75223bacabc5f210603c/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "duyet/aidr",
-      "path": "apps/web/src/components/WebMcpTools.tsx",
-      "url": "https://github.com/duyet/aidr/blob/833ba8460d042cffd9204b294972234175cb4958/apps/web/src/components/WebMcpTools.tsx",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "egolens/egolens",
       "path": "README.md",
       "url": "https://github.com/egolens/egolens/blob/b1e0dcbf43a8da0112bb68a66b13610fde90cfde/README.md",
+      "query": "\"document.modelContext.registerTool\" in:file"
+    },
+    {
+      "repository": "ejecuta-latam/retailab-shopping-mcp",
+      "path": "README.md",
+      "url": "https://github.com/ejecuta-latam/retailab-shopping-mcp/blob/17016bc760c11eb43beadc00fc18ddd6264ec2fd/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
@@ -261,24 +99,6 @@
       "path": "docs/examples/react.md",
       "url": "https://github.com/emingure/simple-webmcp/blob/e8379e8ac29b7508e8d9db36d8af110033f7c737/docs/examples/react.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "escapeboy/agent-fleet-o",
-      "path": "resources/js/webmcp.js",
-      "url": "https://github.com/escapeboy/agent-fleet-o/blob/1a1826c1b6934aa758daa1f5303158304fe860ef/resources/js/webmcp.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "escapeboy/claude-code-kit",
-      "path": "14-webmcp/guide.md",
-      "url": "https://github.com/escapeboy/claude-code-kit/blob/09e25f6e2b9d47ea8a52e1a3ba6d83c77b96530c/14-webmcp/guide.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "fanyong920/jvppeteer",
-      "path": "example/src/main/java/com/ruiyun/example/WcbMCPTest.java",
-      "url": "https://github.com/fanyong920/jvppeteer/blob/f30e6aaaa1a43f8a8bdc61b6648fd331cc12b00a/example/src/main/java/com/ruiyun/example/WcbMCPTest.java",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "forter/agentic-readiness-guide",
@@ -289,20 +109,8 @@
     {
       "repository": "FreemapSlovakia/freemap-v3-react",
       "path": "doc/webmcp.md",
-      "url": "https://github.com/FreemapSlovakia/freemap-v3-react/blob/1895df7098e635a282f7450e1c77ae993b37f9bc/doc/webmcp.md",
+      "url": "https://github.com/FreemapSlovakia/freemap-v3-react/blob/2b6fb7e76b60ea9bbe0ead8ea1fe35fbd5e5a9d4/doc/webmcp.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "frontman-ai/frontman",
-      "path": "apps/marketing/README.md",
-      "url": "https://github.com/frontman-ai/frontman/blob/2492de985157c87d430b8524535040616cc1b88d/apps/marketing/README.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "fru1tworld/cs-study",
-      "path": "reference/standard/w3c/webmcp.md",
-      "url": "https://github.com/fru1tworld/cs-study/blob/847638caf88034b68b0a74b7744710b17c66433e/reference/standard/w3c/webmcp.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "fzlzjerry/tarot-mcp",
@@ -329,48 +137,6 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "guilhermeleste/formasl-site",
-      "path": "INVENTARIO-PRE-DEPLOY.md",
-      "url": "https://github.com/guilhermeleste/formasl-site/blob/0c6aefc0484f92cf8bc94e0fc0b75ee9758a09d7/INVENTARIO-PRE-DEPLOY.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "heyderekj/binky",
-      "path": "site/llms.txt",
-      "url": "https://github.com/heyderekj/binky/blob/2136d75ec3e51181a75dd51b2b496192fb9d65f0/site/llms.txt",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "heyderekj/dinky",
-      "path": "site/llms.txt",
-      "url": "https://github.com/heyderekj/dinky/blob/ab7326460265bd1b8a4572aabc197a5a472216a6/site/llms.txt",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "hoox-sh/axis",
-      "path": "functions/mcp.ts",
-      "url": "https://github.com/hoox-sh/axis/blob/7f599ca942da6b252dae5596ad896d238c1a51b2/functions/mcp.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "hxlog/prologue.dev",
-      "path": "CLAUDE.md",
-      "url": "https://github.com/hxlog/prologue.dev/blob/014dd468a5284a3dc4fac232b229036d1c0ba8b4/CLAUDE.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "hxlog/prologue.dev",
-      "path": "docs/CLOUDFLARE-AUDIT.md",
-      "url": "https://github.com/hxlog/prologue.dev/blob/014dd468a5284a3dc4fac232b229036d1c0ba8b4/docs/CLOUDFLARE-AUDIT.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "hxlog/prologue.dev",
-      "path": "docs/DEPLOY-CLOUDFLARE.md",
-      "url": "https://github.com/hxlog/prologue.dev/blob/014dd468a5284a3dc4fac232b229036d1c0ba8b4/docs/DEPLOY-CLOUDFLARE.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "igrigorik/AgentBoard",
       "path": "examples/AGENTS.md",
       "url": "https://github.com/igrigorik/AgentBoard/blob/c99e026567a3444ee4645e1590e61ab8fd71c419/examples/AGENTS.md",
@@ -381,12 +147,6 @@
       "path": "README.md",
       "url": "https://github.com/igrigorik/AgentBoard/blob/c99e026567a3444ee4645e1590e61ab8fd71c419/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "Ikalus1988/MisakaNet",
-      "path": "docs/maintainer/handoff-2026-10-21.md",
-      "url": "https://github.com/Ikalus1988/MisakaNet/blob/315992c3102977dcf7dccc79b2e17a2f81eeec18/docs/maintainer/handoff-2026-10-21.md",
-      "query": "\".webmcp/bridge.js\" in:file"
     },
     {
       "repository": "jane-chao/bouquet-studio",
@@ -403,7 +163,7 @@
     {
       "repository": "job-hunter-toolkit/job-hunter-toolkit",
       "path": "docs/design/webmcp.md",
-      "url": "https://github.com/job-hunter-toolkit/job-hunter-toolkit/blob/055873960fd16cebb4d3bd028ae4d6bbc22c5cb5/docs/design/webmcp.md",
+      "url": "https://github.com/job-hunter-toolkit/job-hunter-toolkit/blob/9c54e45988f346bb2082a00c9eb1fa07f77bbe79/docs/design/webmcp.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
@@ -415,7 +175,7 @@
     {
       "repository": "judegomila/OnCo",
       "path": "docs/webmcp.md",
-      "url": "https://github.com/judegomila/OnCo/blob/dea18d7cccee439db9961d326d86df331cf68932/docs/webmcp.md",
+      "url": "https://github.com/judegomila/OnCo/blob/024249db86e7df877f59ab392f8cfe311cba445f/docs/webmcp.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
@@ -425,58 +185,16 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "keak-ai/webmcp-core",
+      "repository": "Kazuma-Codes/Job-MCP",
       "path": "README.md",
-      "url": "https://github.com/keak-ai/webmcp-core/blob/5415d69ce142cb50db2baa2523d82bf76d7b0f88/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "koumoul-dev/vuetify-jsonschema-form",
-      "path": "doc/layouts/default.vue",
-      "url": "https://github.com/koumoul-dev/vuetify-jsonschema-form/blob/e73386932ef6139d4a57538edfe29b107823a867/doc/layouts/default.vue",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "lightpanda-io/demo",
-      "path": "public/webmcp/app.js",
-      "url": "https://github.com/lightpanda-io/demo/blob/7c4cefaef855cb76bd4c2d52847fb2b4f8b1f726/public/webmcp/app.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
+      "url": "https://github.com/Kazuma-Codes/Job-MCP/blob/493e0589a09d147ebce0093bdf8a9170778508d3/README.md",
+      "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
       "repository": "lightspeedwp/.github",
       "path": "skills/webmcpify/SKILL.md",
-      "url": "https://github.com/lightspeedwp/.github/blob/58e23c6770db8b2ec37abcfb13e34dfc1cb135ff/skills/webmcpify/SKILL.md",
+      "url": "https://github.com/lightspeedwp/.github/blob/c08a3d66224abad8523d18e4d0e4b49cfb777c2f/skills/webmcpify/SKILL.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "link2004/webmcp-googlemap",
-      "path": "README.md",
-      "url": "https://github.com/link2004/webmcp-googlemap/blob/37f6bb0f9f2d01811264e71367225d14eea8f316/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "linxule/mcp-music-studio",
-      "path": "privacy.html",
-      "url": "https://github.com/linxule/mcp-music-studio/blob/4d55570b18489a5cca15deffb32b3f7056371745/privacy.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "linxule/mcp-music-studio",
-      "path": "scripts/verify-share-webmcp.mjs",
-      "url": "https://github.com/linxule/mcp-music-studio/blob/4d55570b18489a5cca15deffb32b3f7056371745/scripts/verify-share-webmcp.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "linxule/vellum",
-      "path": "app/mcp-app.html",
-      "url": "https://github.com/linxule/vellum/blob/cd71a0b5de74bb77f355dd7feefd998f602076ba/app/mcp-app.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "linxule/vellum",
-      "path": "docs/WEBMCP.md",
-      "url": "https://github.com/linxule/vellum/blob/cd71a0b5de74bb77f355dd7feefd998f602076ba/docs/WEBMCP.md",
-      "query": "\".webmcp/bridge.js\" in:file"
     },
     {
       "repository": "lonormaly/builders-stack",
@@ -491,48 +209,6 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "marian-kamenistak/elc-conference-mcp-tickets",
-      "path": "src/links.ts",
-      "url": "https://github.com/marian-kamenistak/elc-conference-mcp-tickets/blob/1ac2f835f607f7389571e363a86f7371d5377434/src/links.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "MatthiasReinholz/agentic-readiness-scanner",
-      "path": "packages/catalog/fixes/B5.9.md",
-      "url": "https://github.com/MatthiasReinholz/agentic-readiness-scanner/blob/ed11cd17533cc1e527b3df96bddfcf59322c2788/packages/catalog/fixes/B5.9.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "MatthiasReinholz/agentic-readiness-scanner",
-      "path": "packages/catalog/knowledge/B5.9.md",
-      "url": "https://github.com/MatthiasReinholz/agentic-readiness-scanner/blob/ed11cd17533cc1e527b3df96bddfcf59322c2788/packages/catalog/knowledge/B5.9.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS",
-      "path": "DISCOVERY.md",
-      "url": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/8865129172a16e2a296172418fcdc78588ecdc33/DISCOVERY.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS",
-      "path": "site/public/_headers",
-      "url": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/8865129172a16e2a296172418fcdc78588ecdc33/site/public/_headers",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "mia-cx/earshot",
-      "path": "scripts/indexnow.spec.ts",
-      "url": "https://github.com/mia-cx/earshot/blob/7ebb1628239571f3a449594f8d505aa5ced12df9/scripts/indexnow.spec.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "mia-cx/skills",
-      "path": "skills/webmcp/SKILL.md",
-      "url": "https://github.com/mia-cx/skills/blob/026a3fe9d6196413fab38fce90a16d83409c419f/skills/webmcp/SKILL.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "Milothik/olfaria-webmcp",
       "path": "docs/WEBMCP.md",
       "url": "https://github.com/Milothik/olfaria-webmcp/blob/c66b6231847c87937f34d5e12ce7f3ea3713f110/docs/WEBMCP.md",
@@ -543,12 +219,6 @@
       "path": "studio/docs/WEBMCP.md",
       "url": "https://github.com/MoizIbnYousaf/marketing-cli/blob/d4f6a926e7ce5b34ea9ad36b3c20d42fbb7a2e64/studio/docs/WEBMCP.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "Morpheos22/Pitch-Perfect",
-      "path": "CLOUDFLARE-DEPLOY.md",
-      "url": "https://github.com/Morpheos22/Pitch-Perfect/blob/be146673c4ac2a804a2e883e7beca9a170e4db25/CLOUDFLARE-DEPLOY.md",
-      "query": "\".webmcp/bridge.js\" in:file"
     },
     {
       "repository": "nulib/dc-nextjs",
@@ -563,40 +233,16 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "oddharsh/site",
-      "path": "src/content/md/security.md",
-      "url": "https://github.com/oddharsh/site/blob/7058b1789180503e9adb65267cd75eb8cc96b140/src/content/md/security.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "ojcp-org/ojcp",
       "path": "docs/proposal.md",
       "url": "https://github.com/ojcp-org/ojcp/blob/a858760f43345b551bc63acf81574a2f4a4ad0cf/docs/proposal.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "Omer-F-Ylmz/omer-skills",
-      "path": "docs/site-inceleme/godly.design.md",
-      "url": "https://github.com/Omer-F-Ylmz/omer-skills/blob/e7ff4b470ca740e9cb592437b0687f94a92120e8/docs/site-inceleme/godly.design.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "Open-Commerce-Protocol/OCP-Catalog",
-      "path": "apps/ocp-site-web/src/content/examples/webmcp-demo.md",
-      "url": "https://github.com/Open-Commerce-Protocol/OCP-Catalog/blob/4cec70a24ce21b56cb3727b7f32a762fd68da40c/apps/ocp-site-web/src/content/examples/webmcp-demo.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
       "repository": "open-horizon-labs/unified-hifi-control",
       "path": "docs/webmcp.md",
       "url": "https://github.com/open-horizon-labs/unified-hifi-control/blob/e99f468bf4acb9c205274cff4969cd4b4a40ba31/docs/webmcp.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "openakita/openakita",
-      "path": "src/openakita/tools/browser/webmcp.py",
-      "url": "https://github.com/openakita/openakita/blob/5f5b38da728274f0fd06461a481851be7c0bca6a/src/openakita/tools/browser/webmcp.py",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "openknowledge-sh/openknowledge",
@@ -607,97 +253,25 @@
     {
       "repository": "opentiny/webmcp-sdk",
       "path": "README.md",
-      "url": "https://github.com/opentiny/webmcp-sdk/blob/1fe2f0b6b5e314c786c3c858c5a9e815ab7faa17/README.md",
+      "url": "https://github.com/opentiny/webmcp-sdk/blob/25f141951724cf477ce450159a19b35b28f934af/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "parterburn/dabble.me",
-      "path": "public/webmcp.js",
-      "url": "https://github.com/parterburn/dabble.me/blob/2540055cd003af78fe45557fc4bcfb18c1143431/public/webmcp.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "patrickgwsmith/qip",
-      "path": "site/recipes.md",
-      "url": "https://github.com/patrickgwsmith/qip/blob/c1e6c33c487b0134fc00af137a4026cc6e5d289e/site/recipes.md",
-      "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "pereira-tech-talks/pereiratechtalks.com",
-      "path": "public/auth.md",
-      "url": "https://github.com/pereira-tech-talks/pereiratechtalks.com/blob/7ffbcbf8de5e7e0b97a2409ebbaad45648ac071e/public/auth.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "PGHQdev/OpenScreenShot",
-      "path": "site/src/scripts/webmcp.js",
-      "url": "https://github.com/PGHQdev/OpenScreenShot/blob/b85b5efdc063884354935de525f7e1f6ef827e48/site/src/scripts/webmcp.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "plasmate-labs/plasmate",
       "path": "docs/WEBMCP.md",
-      "url": "https://github.com/plasmate-labs/plasmate/blob/94673cabdf265ff07b4217a3632b85a9811a72c4/docs/WEBMCP.md",
+      "url": "https://github.com/plasmate-labs/plasmate/blob/b28c7ffe26aed01ef458ef5a8f38c3ec9048051e/docs/WEBMCP.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "pocketpaw/pocketpaw",
-      "path": "docs/advanced/webmcp.mdx",
-      "url": "https://github.com/pocketpaw/pocketpaw/blob/cf8647dda3c6f53d9a9f5b207a377baf0e2184f7/docs/advanced/webmcp.mdx",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "qdhenry/Claude-Command-Suite",
-      "path": ".claude/skills/webmcp/templates/imperative-tool.md",
-      "url": "https://github.com/qdhenry/Claude-Command-Suite/blob/e89b2f0b54f536a695ed7ae2e6e75e760b7a849e/.claude/skills/webmcp/templates/imperative-tool.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "qdhenry/Claude-Command-Suite",
-      "path": ".claude/skills/webmcp/workflows/add-imperative-tool.md",
-      "url": "https://github.com/qdhenry/Claude-Command-Suite/blob/e89b2f0b54f536a695ed7ae2e6e75e760b7a849e/.claude/skills/webmcp/workflows/add-imperative-tool.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "qdhenry/Claude-Command-Suite",
-      "path": ".claude/skills/webmcp/workflows/setup-webmcp.md",
-      "url": "https://github.com/qdhenry/Claude-Command-Suite/blob/e89b2f0b54f536a695ed7ae2e6e75e760b7a849e/.claude/skills/webmcp/workflows/setup-webmcp.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "QNFO/qnfo-workers",
-      "path": "docs/WEBMCP.md",
-      "url": "https://github.com/QNFO/qnfo-workers/blob/0bdcbd11180539cf22be88b65b06e63904115161/docs/WEBMCP.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "QNFO/qnfo-workers",
-      "path": "scripts/webmcp-smoke.mjs",
-      "url": "https://github.com/QNFO/qnfo-workers/blob/0bdcbd11180539cf22be88b65b06e63904115161/scripts/webmcp-smoke.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "QNFO/qnfo-workers",
-      "path": "scripts/webmcp-verify.mjs",
-      "url": "https://github.com/QNFO/qnfo-workers/blob/0bdcbd11180539cf22be88b65b06e63904115161/scripts/webmcp-verify.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "raultov/biznaga-26-web-agentica",
-      "path": "slides/slides.md",
-      "url": "https://github.com/raultov/biznaga-26-web-agentica/blob/84379a73e3022efe8d373a5f745035b143ae7fe9/slides/slides.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "royalplugins/royal-mcp",
-      "path": "templates/admin/settings.php",
-      "url": "https://github.com/royalplugins/royal-mcp/blob/67c5aa14f9cbfe6185b26036db4e2584ee309201/templates/admin/settings.php",
-      "query": "\".webmcp/bridge.js\" in:file"
     },
     {
       "repository": "sdras/webmcp-demo",
       "path": "app.js",
       "url": "https://github.com/sdras/webmcp-demo/blob/45ddb9060b08fba6ce2a14f4240f77beaf404608/app.js",
+      "query": "\"document.modelContext.registerTool\" in:file"
+    },
+    {
+      "repository": "sivaratrisrinivas/stratagem",
+      "path": "README.md",
+      "url": "https://github.com/sivaratrisrinivas/stratagem/blob/e283794c3b88629a2e7ef8bd4a0c2e01d906e114/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
@@ -707,166 +281,10 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "syumai/cloudflare-blog-summaries",
-      "path": "examples/webmcp/README.md",
-      "url": "https://github.com/syumai/cloudflare-blog-summaries/blob/fe7481f99962aa478982c349d6fdba0940c039e7/examples/webmcp/README.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "syumai/cloudflare-blog-summaries",
-      "path": "examples/webmcp/src/index.ts",
-      "url": "https://github.com/syumai/cloudflare-blog-summaries/blob/fe7481f99962aa478982c349d6fdba0940c039e7/examples/webmcp/src/index.ts",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "TanStack/devtools",
-      "path": "docs/webmcp-tools.md",
-      "url": "https://github.com/TanStack/devtools/blob/1ff67341c1c28af3ce2ae3522e44064f08fea785/docs/webmcp-tools.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "TanStack/devtools",
-      "path": "packages/devtools-webmcp/README.md",
-      "url": "https://github.com/TanStack/devtools/blob/1ff67341c1c28af3ce2ae3522e44064f08fea785/packages/devtools-webmcp/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "tbdavid2019/888ip",
-      "path": "CHANGELOG.md",
-      "url": "https://github.com/tbdavid2019/888ip/blob/a52146d67dc7afdebb717247f42e5272536cf467/CHANGELOG.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "tbdavid2019/888ip",
-      "path": "public/llms-full.txt",
-      "url": "https://github.com/tbdavid2019/888ip/blob/a52146d67dc7afdebb717247f42e5272536cf467/public/llms-full.txt",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "teaguesterling/duckdb_mcp",
-      "path": "src/webmcp/webmcp_client.js",
-      "url": "https://github.com/teaguesterling/duckdb_mcp/blob/7ba1d0a5bae6449b4807d332c0c978b396afd4cb/src/webmcp/webmcp_client.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "temporal-sa/journey-platform",
-      "path": "scripts/dev-webmcp.sh",
-      "url": "https://github.com/temporal-sa/journey-platform/blob/e19445407f5c00f150ab36d0240895e54c80cc84/scripts/dev-webmcp.sh",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "temporal-sa/journey-platform",
-      "path": "web/index.html",
-      "url": "https://github.com/temporal-sa/journey-platform/blob/e19445407f5c00f150ab36d0240895e54c80cc84/web/index.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "TheGreatAxios/faraday",
-      "path": "WEBMCP.md",
-      "url": "https://github.com/TheGreatAxios/faraday/blob/dde39060dda04e00b743eac1a98cb47c500fffcb/WEBMCP.md",
-      "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "Threesided-Studios/vegaskiddos",
-      "path": "worker.mjs",
-      "url": "https://github.com/Threesided-Studios/vegaskiddos/blob/a68c79990add7a96dee9760e4c9f81c247d7b97b/worker.mjs",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "umaywant2/TriadicFrameworks",
-      "path": "docs/Light/index.html",
-      "url": "https://github.com/umaywant2/TriadicFrameworks/blob/58368c038187907f9426918f8acd93a9bb5fae76/docs/Light/index.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "umaywant2/TriadicFrameworks",
-      "path": "html/Light/index.html",
-      "url": "https://github.com/umaywant2/TriadicFrameworks/blob/58368c038187907f9426918f8acd93a9bb5fae76/html/Light/index.html",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
       "repository": "vanessamarely/webmcp-action",
       "path": "README.md",
       "url": "https://github.com/vanessamarely/webmcp-action/blob/99fb7c193afcad0010a12de03273a7dc3b888929/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "wandersepulveda2013/toolisto-web",
-      "path": "ACTIVE-MISSION.md",
-      "url": "https://github.com/wandersepulveda2013/toolisto-web/blob/5e0534bffd00d56a21318ece8f218b29d9ad0590/ACTIVE-MISSION.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "wandersepulveda2013/toolisto-web",
-      "path": "artifacts/cloudflare-webmcp/investigation.md",
-      "url": "https://github.com/wandersepulveda2013/toolisto-web/blob/5e0534bffd00d56a21318ece8f218b29d9ad0590/artifacts/cloudflare-webmcp/investigation.md",
-      "query": "\".webmcp/bridge.js\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/chrome-devtools-quickstart",
-      "path": "counter.js",
-      "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart/blob/73389a63a2561f9c6a64da02b21cd87ec94efac7/counter.js",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/chrome-devtools-quickstart",
-      "path": "README.md",
-      "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart/blob/73389a63a2561f9c6a64da02b21cd87ec94efac7/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "AGENTS.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/AGENTS.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "angular/README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/angular/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "CHANGELOG.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/CHANGELOG.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "phoenix-liveview/README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/phoenix-liveview/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "rails/README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/rails/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "svelte/README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/svelte/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "vanilla/README.md",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/vanilla/README.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "WebMCP-org/examples",
-      "path": "vanilla/src/main.ts",
-      "url": "https://github.com/WebMCP-org/examples/blob/0c4a2a18c2f4d8626d23c90cfeb13cab676a9e6d/vanilla/src/main.ts",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
     },
     {
       "repository": "xability/maidr",
@@ -875,27 +293,9 @@
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
-      "repository": "Xceptance/posters-demo-store",
-      "path": "specifications/doc/webmcp-integration.md",
-      "url": "https://github.com/Xceptance/posters-demo-store/blob/fe94bb41ddf513057d9b99f5346677d3161cece9/specifications/doc/webmcp-integration.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "yigitkonur/awesome-webmcp",
-      "path": "docs/api-reference.md",
-      "url": "https://github.com/yigitkonur/awesome-webmcp/blob/67f59330ca14ad96a362b018b166b4b1169cba00/docs/api-reference.md",
-      "query": "\"navigator.modelContext.registerTool\" in:file"
-    },
-    {
       "repository": "Ying-Kai-Liao/jev-browser",
       "path": "README.md",
       "url": "https://github.com/Ying-Kai-Liao/jev-browser/blob/b407745d1c670e6738118c5e11726916f02bfa5a/README.md",
-      "query": "\"document.modelContext.registerTool\" in:file"
-    },
-    {
-      "repository": "zap-studio/monorepo",
-      "path": "docs/webmcp/README.md",
-      "url": "https://github.com/zap-studio/monorepo/blob/2e7ce9c20cb50669d651b14417a7fe1d71e118f7/docs/webmcp/README.md",
       "query": "\"document.modelContext.registerTool\" in:file"
     },
     {
