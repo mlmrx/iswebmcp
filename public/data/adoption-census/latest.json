@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:16:38.043Z",
+  "generatedAt": "2026-12-14T04:27:11.150Z",
   "scope": "tranco-top-10000",
   "source": {
     "name": "Tranco",
-    "listId": "XNGVN",
-    "listUrl": "https://tranco-list.eu/list/XNGVN/full",
-    "listDate": "2026-12-12",
+    "listId": "8PNXV",
+    "listUrl": "https://tranco-list.eu/list/8PNXV/full",
+    "listDate": "2026-12-13",
     "description": "A reproducible research ranking of popular domains; used as a popularity proxy, not direct traffic measurement."
   },
   "coverage": {
     "scheduledCount": 10000,
     "attemptedCount": 10000,
     "detectedCount": 21,
-    "notDetectedCount": 5340,
-    "robotsBlockedCount": 987,
-    "unreachableCount": 3619,
-    "unsupportedCount": 33,
-    "documentSurfaceCount": 7,
-    "navigatorSurfaceCount": 6,
+    "notDetectedCount": 5424,
+    "robotsBlockedCount": 979,
+    "unreachableCount": 3545,
+    "unsupportedCount": 31,
+    "documentSurfaceCount": 6,
+    "navigatorSurfaceCount": 5,
     "bridgeSurfaceCount": 16,
     "namedToolDefinitions": 9
   },
-  "auditDigest": "a4918a71c894d92d4391de22fe3cffe6a46fcb709a4195a28a3034c6e4ddc22a",
+  "auditDigest": "77a8abe9e86a4877848baf7609b2842ae1b531fad6ff4160908fb572471edc2f",
   "rowPolicy": "The denominator includes every scheduled domain and every collection outcome. The retained detections array contains only positive WebMCP source signals; not-detected and blocked domains remain represented in coverage counts.",
   "detections": [
     {
@@ -34,12 +34,12 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 1000000,
       "redirects": 1
     },
     {
-      "popularityRank": 98,
+      "popularityRank": 102,
       "domain": "workers.dev",
       "url": "https://workers.dev/",
       "finalUrl": "https://www.cloudflare.com/products/workers/",
@@ -47,7 +47,7 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 783822,
       "redirects": 2
     },
@@ -60,12 +60,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 305433,
       "redirects": 1
     },
     {
-      "popularityRank": 172,
+      "popularityRank": 175,
       "domain": "pages.dev",
       "url": "https://pages.dev/",
       "finalUrl": "https://www.cloudflare.com/products/pages/",
@@ -73,12 +73,12 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 627772,
       "redirects": 2
     },
     {
-      "popularityRank": 717,
+      "popularityRank": 716,
       "domain": "asus.com",
       "url": "https://asus.com/",
       "finalUrl": "https://www.asus.com/",
@@ -86,12 +86,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 453079,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 445176,
       "redirects": 1
     },
     {
-      "popularityRank": 739,
+      "popularityRank": 728,
       "domain": "hugedomains.com",
       "url": "https://hugedomains.com/",
       "finalUrl": "https://www.hugedomains.com/",
@@ -99,12 +99,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 56434,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 56638,
       "redirects": 1
     },
     {
-      "popularityRank": 744,
+      "popularityRank": 742,
       "domain": "cloudinary.com",
       "url": "https://cloudinary.com/",
       "finalUrl": "https://cloudinary.com/",
@@ -112,12 +112,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 376441,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 376501,
       "redirects": 0
     },
     {
-      "popularityRank": 1080,
+      "popularityRank": 1083,
       "domain": "bitdefender.net",
       "url": "https://bitdefender.net/",
       "finalUrl": "https://www.bitdefender.com/en-us/",
@@ -125,7 +125,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 41336,
       "redirects": 2
     },
@@ -142,12 +142,12 @@
         "WebMCP bridge or manifest marker"
       ],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 923269,
       "redirects": 1
     },
     {
-      "popularityRank": 1190,
+      "popularityRank": 1184,
       "domain": "onrender.com",
       "url": "https://onrender.com/",
       "finalUrl": "https://render.com/",
@@ -155,12 +155,12 @@
       "surface": "navigator",
       "signals": ["navigator.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 752616,
       "redirects": 1
     },
     {
-      "popularityRank": 1844,
+      "popularityRank": 1843,
       "domain": "bitdefender.com",
       "url": "https://bitdefender.com/",
       "finalUrl": "https://www.bitdefender.com/en-us/",
@@ -168,29 +168,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 41336,
       "redirects": 2
     },
     {
-      "popularityRank": 1853,
-      "domain": "hostinger.com",
-      "url": "https://hostinger.com/",
-      "finalUrl": "https://www.hostinger.com/",
-      "state": "detected",
-      "surface": "mixed",
-      "signals": [
-        "document.modelContext",
-        "navigator.modelContext",
-        "registerTool"
-      ],
-      "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 799296,
-      "redirects": 1
-    },
-    {
-      "popularityRank": 2157,
+      "popularityRank": 2137,
       "domain": "island.io",
       "url": "https://island.io/",
       "finalUrl": "https://www.island.io/",
@@ -198,12 +181,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 276787,
       "redirects": 1
     },
     {
-      "popularityRank": 2394,
+      "popularityRank": 2396,
       "domain": "cookiebot.com",
       "url": "https://cookiebot.com/",
       "finalUrl": "https://www.cookiebot.com/",
@@ -211,12 +194,12 @@
       "surface": "mixed",
       "signals": ["document.modelContext", "navigator.modelContext"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 1000000,
       "redirects": 1
     },
     {
-      "popularityRank": 2435,
+      "popularityRank": 2453,
       "domain": "customer.io",
       "url": "https://customer.io/",
       "finalUrl": "https://customer.io/",
@@ -224,12 +207,25 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 580016,
       "redirects": 0
     },
     {
-      "popularityRank": 3159,
+      "popularityRank": 2882,
+      "domain": "zapier.com",
+      "url": "https://zapier.com/",
+      "finalUrl": "https://zapier.com/",
+      "state": "detected",
+      "surface": "bridge",
+      "signals": ["WebMCP bridge or manifest marker"],
+      "tools": [],
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 552815,
+      "redirects": 0
+    },
+    {
+      "popularityRank": 3161,
       "domain": "monday.com",
       "url": "https://monday.com/",
       "finalUrl": "https://monday.com/",
@@ -237,12 +233,12 @@
       "surface": "navigator",
       "signals": ["navigator.modelContext", "registerTool"],
       "tools": ["navigate_by_use_case"],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 617678,
       "redirects": 0
     },
     {
-      "popularityRank": 4048,
+      "popularityRank": 4062,
       "domain": "elementor.com",
       "url": "https://elementor.com/",
       "finalUrl": "https://elementor.com/",
@@ -263,12 +259,12 @@
         "list_resources",
         "search_elementor"
       ],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 636377,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 636026,
       "redirects": 0
     },
     {
-      "popularityRank": 4386,
+      "popularityRank": 4432,
       "domain": "gist.build",
       "url": "https://gist.build/",
       "finalUrl": "https://customer.io/channels/in-app",
@@ -276,12 +272,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
+      "checkedAt": "2026-12-14T04:27:11.150Z",
       "bytesRead": 481966,
       "redirects": 3
     },
     {
-      "popularityRank": 7760,
+      "popularityRank": 7635,
       "domain": "floxis.tech",
       "url": "https://floxis.tech/",
       "finalUrl": "https://floxis.tech/",
@@ -289,12 +285,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 48939,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 49022,
       "redirects": 0
     },
     {
-      "popularityRank": 8528,
+      "popularityRank": 8539,
       "domain": "illumin.com",
       "url": "https://illumin.com/",
       "finalUrl": "https://illumin.com/",
@@ -302,12 +298,12 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 248189,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 248185,
       "redirects": 0
     },
     {
-      "popularityRank": 8944,
+      "popularityRank": 8948,
       "domain": "abhibus.com",
       "url": "https://abhibus.com/",
       "finalUrl": "https://www.abhibus.com/",
@@ -315,8 +311,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-13T05:16:38.043Z",
-      "bytesRead": 842919,
+      "checkedAt": "2026-12-14T04:27:11.150Z",
+      "bytesRead": 842921,
       "redirects": 1
     }
   ]
