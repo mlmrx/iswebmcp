@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:38:59.905Z",
+  "generatedAt": "2026-12-16T21:49:55.608Z",
   "scope": "tranco-top-10000",
   "source": {
     "name": "Tranco",
@@ -12,17 +12,17 @@
   "coverage": {
     "scheduledCount": 10000,
     "attemptedCount": 10000,
-    "detectedCount": 23,
-    "notDetectedCount": 5217,
-    "robotsBlockedCount": 950,
-    "unreachableCount": 3780,
-    "unsupportedCount": 30,
+    "detectedCount": 24,
+    "notDetectedCount": 5042,
+    "robotsBlockedCount": 900,
+    "unreachableCount": 4007,
+    "unsupportedCount": 27,
     "documentSurfaceCount": 7,
     "navigatorSurfaceCount": 6,
-    "bridgeSurfaceCount": 18,
+    "bridgeSurfaceCount": 19,
     "namedToolDefinitions": 9
   },
-  "auditDigest": "8cc7181d6409c3686d8462e967f7ed7ac9f9f9fbb5c14607e2572c7813bc8850",
+  "auditDigest": "392c4988c0454749c6427b79fd8623864654005514aea54df2c914ca39e6d9e5",
   "rowPolicy": "The denominator includes every scheduled domain and every collection outcome. The retained detections array contains only positive WebMCP source signals; not-detected and blocked domains remain represented in coverage counts.",
   "detections": [
     {
@@ -34,7 +34,7 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 1000000,
       "redirects": 1
     },
@@ -47,7 +47,7 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 798863,
       "redirects": 2
     },
@@ -60,8 +60,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 305433,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 305083,
       "redirects": 1
     },
     {
@@ -73,7 +73,7 @@
       "surface": "document",
       "signals": ["document.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 642724,
       "redirects": 2
     },
@@ -86,8 +86,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 56482,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 56683,
       "redirects": 1
     },
     {
@@ -99,8 +99,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 453133,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 453257,
       "redirects": 1
     },
     {
@@ -112,7 +112,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 376501,
       "redirects": 0
     },
@@ -125,7 +125,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 41336,
       "redirects": 2
     },
@@ -142,7 +142,7 @@
         "WebMCP bridge or manifest marker"
       ],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 915750,
       "redirects": 1
     },
@@ -155,7 +155,7 @@
       "surface": "navigator",
       "signals": ["navigator.modelContext", "registerTool"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 752593,
       "redirects": 1
     },
@@ -168,7 +168,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 41336,
       "redirects": 2
     },
@@ -176,7 +176,7 @@
       "popularityRank": 1843,
       "domain": "hostinger.com",
       "url": "https://hostinger.com/",
-      "finalUrl": "https://www.hostinger.com/1",
+      "finalUrl": "https://www.hostinger.com/",
       "state": "detected",
       "surface": "mixed",
       "signals": [
@@ -185,9 +185,9 @@
         "registerTool"
       ],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 826177,
-      "redirects": 2
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 818581,
+      "redirects": 1
     },
     {
       "popularityRank": 2110,
@@ -198,8 +198,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 277231,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 279888,
       "redirects": 1
     },
     {
@@ -211,7 +211,7 @@
       "surface": "mixed",
       "signals": ["document.modelContext", "navigator.modelContext"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 1000000,
       "redirects": 1
     },
@@ -224,8 +224,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 621665,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 622239,
       "redirects": 0
     },
     {
@@ -237,8 +237,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 578346,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 578674,
       "redirects": 0
     },
     {
@@ -250,9 +250,22 @@
       "surface": "navigator",
       "signals": ["navigator.modelContext", "registerTool"],
       "tools": ["navigate_by_use_case"],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 617678,
       "redirects": 0
+    },
+    {
+      "popularityRank": 4094,
+      "domain": "dmca.com",
+      "url": "https://dmca.com/",
+      "finalUrl": "https://www.dmca.com/",
+      "state": "detected",
+      "surface": "bridge",
+      "signals": ["WebMCP bridge or manifest marker"],
+      "tools": [],
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 621406,
+      "redirects": 1
     },
     {
       "popularityRank": 4117,
@@ -276,7 +289,7 @@
         "list_resources",
         "search_elementor"
       ],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 636026,
       "redirects": 0
     },
@@ -289,8 +302,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 482439,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 482923,
       "redirects": 3
     },
     {
@@ -302,7 +315,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 397855,
       "redirects": 1
     },
@@ -315,7 +328,7 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
+      "checkedAt": "2026-12-16T21:49:55.608Z",
       "bytesRead": 49098,
       "redirects": 0
     },
@@ -328,8 +341,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 251886,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 251876,
       "redirects": 0
     },
     {
@@ -341,8 +354,8 @@
       "surface": "bridge",
       "signals": ["WebMCP bridge or manifest marker"],
       "tools": [],
-      "checkedAt": "2026-12-16T06:38:59.905Z",
-      "bytesRead": 859293,
+      "checkedAt": "2026-12-16T21:49:55.608Z",
+      "bytesRead": 806275,
       "redirects": 1
     }
   ]
