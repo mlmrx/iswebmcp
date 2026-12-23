@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T20:25:42.566Z",
+  "generatedAt": "2026-12-23T20:10:09.056Z",
   "policy": "Unpublished discovery leads only. A repository match is not a deployment and is never promoted without first-party page or runtime evidence.",
-  "previousCandidateCount": 50,
+  "previousCandidateCount": 0,
   "candidateCount": 0,
   "candidates": []
 }
